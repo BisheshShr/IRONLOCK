@@ -63,18 +63,6 @@ In the app, the payment flow:
 - Links to paypal.com/paypalme for quick transfers
 - Opponent's PayPal email shown directly
 
----
-
-## What's new in this version
-
-- **Notifications tab** — real-time alerts when opponent relapses, joins, or pays
-- **Red dot on nav** — unread notification indicator, polled every 12 seconds
-- **Private leaderboards** — only shows battles you're currently in; once you leave, it's gone
-- **In-app payment guide** — shows opponent's exact payment ID, step-by-step instructions, deep links to apps
-- **Payment notification** — opponent gets notified when you mark a payment as sent
-- **Renamed to Novyr**
-
----
 
 ## Firebase DB
 ```
